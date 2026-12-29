@@ -1,0 +1,153 @@
+package com.redhat.demo.camel.saga.model;
+
+import io.quarkus.runtime.annotations.RegisterForReflection;
+
+@RegisterForReflection
+public class OrderDto {
+
+    private String sagaId;
+    private String eventType;
+    private Long userId;
+    private String orderId;
+    private String orderStatus;
+    private String orderMessage;
+    private String paymentId;
+    private String paymentStatus;
+    private String paymentMessage;
+    private Long date;
+    private Double price;
+    private String seatId;
+    private String seatStatus;
+    private String seatMessage;
+    private Boolean budgetReserved;
+    private Boolean forceFailPayment;
+    
+    public String getSagaId() {
+        return sagaId;
+    }
+
+    public void setSagaId(String sagaId) {
+        this.sagaId = sagaId;
+    }
+
+    public String getEventType() {
+        return eventType;
+    }
+
+    public void setEventType(String eventType) {
+        this.eventType = eventType;
+    }
+
+    public String getOrderId() {
+        return orderId;
+    }
+
+    public void setOrderId(String orderId) {
+        this.orderId = orderId;
+    }
+
+    public String getSeatId() {
+        return seatId;
+    }
+
+    public void setSeatId(String seatId) {
+        this.seatId = seatId;
+    }
+
+    public Long getUserId() {
+        return userId;
+    }
+
+    public void setUserId(Long userId) {
+        this.userId = userId;
+    }
+
+    public Long getDate() {
+        return date;
+    }
+
+    public void setDate(Long date) {
+        this.date = date;
+    }
+
+    public Double getPrice() {
+        return price;
+    }
+
+    public void setPrice(Double price) {
+        this.price = price;
+    }
+
+    public String getOrderStatus() {
+        return orderStatus;
+    }
+
+    public void setOrderStatus(String orderStatus) {
+        this.orderStatus = orderStatus;
+    }
+
+    public String getOrderMessage() {
+        return orderMessage;
+    }
+
+    public void setOrderMessage(String orderMessage) {
+        this.orderMessage = orderMessage;
+    }
+
+    public String getPaymentId() {
+        return paymentId;
+    }
+
+    public void setPaymentId(String paymentId) {
+        this.paymentId = paymentId;
+    }
+
+    public String getPaymentStatus() {
+        return paymentStatus;
+    }
+
+    public void setPaymentStatus(String paymentStatus) {
+        this.paymentStatus = paymentStatus;
+    }
+
+    public String getPaymentMessage() {
+        return paymentMessage;
+    }
+
+    public void setPaymentMessage(String paymentMessage) {
+        this.paymentMessage = paymentMessage;
+    }
+
+    public String getSeatStatus() {
+        return seatStatus;
+    }
+
+    public void setSeatStatus(String seatStatus) {
+        this.seatStatus = seatStatus;
+    }
+
+    public void setSeatMessage(String seatMessage) {
+        this.seatMessage = seatMessage;
+    }
+
+    public String getSeatMessage() {
+        return seatMessage;
+    }
+
+    public Boolean getBudgetReserved() {
+        return budgetReserved;
+    }
+
+    public void setBudgetReserved(Boolean budgetReserved) {
+        this.budgetReserved = budgetReserved;
+    }
+
+    public Boolean getForceFailPayment() {
+        return forceFailPayment;
+    }
+
+    public void setForceFailPayment(Boolean forceFailPayment) {
+        this.forceFailPayment = forceFailPayment;
+    }
+
+}
